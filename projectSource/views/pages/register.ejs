@@ -1,0 +1,58 @@
+<%- include ('../partials/header') %>
+<%- include ('../partials/menu') %>
+<%- include ('../partials/message') %>
+
+<main>
+  <body class = "register">
+    <div class="container" > 
+      <div class = "rowRegister row g-0 ">
+        <div class="text-center py-5">
+          <h1>Register:</h1>
+              <form action="/register" method="post">
+                  <div class="form-row py-2 pt-4">  
+                      <!-- Username Input input -->
+                      <div class="text_field offset-2 col-lg-8">
+                        <label class="form-label" for="email"></label>
+                        <input type="text" id="email" required class="form-inputs form-control" pattern = ".+(@).+" name = "email" placeholder="Email address"/>
+                      </div>
+
+                      <div class="text_field offset-2 col-lg-8 pt-2">
+                        <label class="form-label" for="username"></label>
+                        <input type="text" id="username" required class="form-inputs form-control" name = "username" placeholder="Username"/>
+                      </div>
+
+                      <div class="text_field offset-2 col-lg-8 pt-2">
+                        <label class="form-label" for="id"></label>
+                        <input type="text" id="steam_id" required class="form-inputs form-control" name = "steam_id" placeholder="Steam ID"/>
+                      </div>
+
+                      <div class="text_field offset-2 col-lg-8 pt-2">
+                        <label for="inputPassword3" class="form-label"></label>
+                        <input type="password" required name="password" class="form-inputs form-control" id="inputPassword3 password" placeholder="Password">
+                      </div>
+
+                      <div class="form-row pt-5">
+                          <!-- Submit button -->
+                          <div class="offset-1 col-lg-10">
+                            <button type="submit" class="btn1 btn-block mb-4">Register</button>
+                          </div>
+                      </div>  
+
+                  </div> 
+              </form>
+              <form action="/login" method="post">
+                <p class="formHelp text-center">Already have an account? 
+                    <button type="submit" class="btn2" >Login Here</button>
+                </p>
+              </form>
+        </div>    
+      </div>     
+    </div>
+  </body>
+</main>
+
+
+
+
+
+<%- include ('../partials/footer') %>
